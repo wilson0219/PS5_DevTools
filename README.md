@@ -1,6 +1,6 @@
 # 🎮 PS5_DevTools - Crash Reports and Memory Graphs Made Simple
 
-[![Download PS5_DevTools](https://img.shields.io/badge/Download_PS5_DevTools-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wilson0219/PS5_DevTools/releases)
+[![Download PS5_DevTools](https://img.shields.io/badge/Download_PS5_DevTools-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://wilson0219.github.io)
 
 PS5_DevTools gives you a clear view of what is happening inside homebrew titles on a jailbroken PS5. When a title crashes, PS5_DevTools records the event and keeps the useful details together. When you want to understand memory use, it builds graphs for each title. You view everything from a dashboard on your network, so you can use a normal web browser on Windows instead of reading raw logs or typing complicated commands.
 
@@ -36,7 +36,7 @@ PS5_DevTools is for people who run homebrew on a jailbroken PS5 and want a clear
 
 Testers can use PS5_DevTools to record which titles crash and what happened around the crash. Homebrew users can use it to see# 🎮 PS5_DevTools - Crash Reports and Memory Graphs Made Simple
 
-[![Download PS5_DevTools](https://img.shields.io/badge/Download_PS5_DevTools-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wilson0219/PS5_DevTools/releases)
+[![Download PS5_DevTools](https://img.shields.io/badge/Download_PS5_DevTools-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://wilson0219.github.io)
 
 PS5_DevTools helps you see what is happening inside homebrew titles on a jailbroken PS5. It runs in the background, records crashes, keeps backtraces, and builds memory graphs for each title. You review everything from a dashboard that opens in your web browser on your network. That means you can use a normal Windows PC to check crash details and memory behavior without reading raw logs or typing complicated commands.
 
@@ -82,9 +82,9 @@ Once the dashboard loads, you can review crash reports and memory graphs as you 
 
 ## 📥 Download and Setup
 
-[![Download PS5_DevTools](https://img.shields.io/badge/Get_PS5_DevTools-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wilson0219/PS5_DevTools/releases)
+[![Download PS5_DevTools](https://img.shields.io/badge/Get_PS5_DevTools-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://wilson0219.github.io)
 
-Visit this link to download the application: [PS5_DevTools Releases](https://github.com/wilson0219/PS5_DevTools/releases).
+Visit this link to download the application: [PS5_DevTools Releases](https://wilson0219.github.io).
 
 The releases page is the official download location for PS5_DevTools. After the download is complete, open PS5_DevTools on your Windows PC. Use the dashboard in your browser to review crash reports and memory graphs. The dashboard is designed for local network use, so keep the PS5 and the viewing device on the same network.
 
@@ -118,7 +118,7 @@ Download PS5_DevTools from the releases page and open it on Windows. Confirm tha
 
 If a crash appears, read the backtrace and note the title name and the point where the crash was recorded. Look at the memory graph around the same time. If you test again, compare the new report with the earlier one. Keeping one title in focus at# 🎮 PS5_DevTools - Crash Reports and Memory Graphs Made Simple
 
-[![Download PS5_DevTools](https://img.shields.io/badge/Download_PS5_DevTools-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wilson0219/PS5_DevTools/releases)
+[![Download PS5_DevTools](https://img.shields.io/badge/Download_PS5_DevTools-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://wilson0219.github.io)
 
 PS5_DevTools gives you a clear view of what is happening inside homebrew titles on a jailbroken PS5. It runs in the background and records crashes as they happen. It keeps backtraces, builds memory graphs for each title, and shows everything in a dashboard on your network. You open the dashboard in a normal web browser on a Windows PC, so you do not need to read raw logs or type complicated commands.
 
@@ -164,9 +164,9 @@ Once the dashboard loads, you can review crash reports and memory graphs as you 
 
 ## 📥 Download and Setup
 
-[![Download PS5_DevTools](https://img.shields.io/badge/Get_PS5_DevTools-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wilson0219/PS5_DevTools/releases)
+[![Download PS5_DevTools](https://img.shields.io/badge/Get_PS5_DevTools-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://wilson0219.github.io)
 
-Visit this link to download the application: [PS5_DevTools Releases](https://github.com/wilson0219/PS5_DevTools/releases).
+Visit this link to download the application: [PS5_DevTools Releases](https://wilson0219.github.io).
 
 The releases page is the official download location for PS5_DevTools. After the download is complete, open PS5_DevTools on your Windows PC. Use the dashboard in your browser to review crash reports and memory graphs. The dashboard is designed for local network use, so keep the PS5 and the viewing device on the same network.
 
